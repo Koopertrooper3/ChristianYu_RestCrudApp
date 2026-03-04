@@ -46,7 +46,7 @@ public class Student {
     }
 
     public String getSubjectName() {
-        return subjectName;
+        return this.subjectName;
     }
 
     public void setSubjectName(String subjectName) {
